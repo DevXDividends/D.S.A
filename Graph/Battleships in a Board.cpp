@@ -2,7 +2,7 @@
 class Solution {
 public:
     void dfs(int row, int col, vector<vector<char>>& board,
-             vector<vector<bool>>& vis, bool dir) {
+             vector<vector<bool>>& vis, bool dir) { 
         if (dir) {
             for (int i = col; i < board[0].size(); i++) {
                 if (board[row][i] != 'X')
